@@ -143,3 +143,20 @@ chmod +x queries.sh
 ./queries.sh
 ./queries.sh
 ./queries.sh
+pg_dump -U freecodecamp worldcup -f worldcup.sql
+git init
+git add worldcup.sql
+git add insert_data.sh
+git add queries.sh
+git commit -m "Initial commit"
+git remote add origin git@github.com:Ooble5/FreeCodeCamp-World-Cup-Challenge.git
+git push -u origin master
+ssh-keygen -t ed25519 -C "dhagmannsmith@gmail.com"
+cat ~/.ssh/id_ed25519.pub
+git commit -m .
+git -commit -m .
+git add insert_data.sh
+git commit -m "Additional commit"
+git add .
+git -commit -m "Remaining commit"
+git add .
